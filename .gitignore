@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# PyCharm
+.idea/
+
+# Mac
+.DS_Store
+
+# Data generation scripts (not needed for deployment)
+generate_master_data.py
+generate_transactions.py
+generate_summary.py
+check_columns.py
+test_quick_queries.py
+
+# Backups
+*_backup.py
+*_OLD.py
+app_FIXED.py
+
+# Documentation (optional - can keep if you want)
+*.md
+
+# Logs
+*.log

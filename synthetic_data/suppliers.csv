@@ -1,0 +1,26 @@
+supplier_id,supplier_name,contact_person,email,phone,address,city,state,pincode,gstin,pan,payment_terms,lead_time_days,rating,is_active,created_date
+SUP0001,MediSupply India Pvt Ltd,Manoj Varma,contact1@supplier1.com,+91-8779472049,"260, MG Road",Surat,Gujarat,597470,30A47501Z6,ACFB3039B,45 Days,15,4.61,True,2021-12-02 00:00:00
+SUP0002,Healthcare Solutions,Anita Rao,contact2@supplier2.com,+91-9267775211,"377, Industrial Area",Pune,Maharashtra,421656,33B20345Z7,CAFB2680A,30 Days,24,3.94,True,2021-10-02 00:00:00
+SUP0003,Surgical Instruments Co,Divya Reddy,contact3@supplier3.com,+91-9260268183,"360, Commercial Complex",Jaipur,Rajasthan,411103,33B90589Z7,BCPA7655B,60 Days,28,4.62,True,2022-07-22 00:00:00
+SUP0004,Medical Devices Corporation,Vikram Varma,contact4@supplier4.com,+91-8990898878,"801, Commercial Complex",Bangalore,Karnataka,409122,14A40932Z6,BBPC3513C,45 Days,14,4.06,True,2022-10-15 00:00:00
+SUP0005,Pharma Distributors Ltd,Vikram Gupta,contact5@supplier5.com,+91-8202462171,"322, Industrial Area",Jaipur,Rajasthan,465434,13A34385Z8,CBPB5264C,45 Days,9,4.99,True,2022-03-15 00:00:00
+SUP0006,BioMed Suppliers,Suresh Sharma,contact6@supplier6.com,+91-7444719706,"463, Main Street",Kolkata,West Bengal,587005,24A99381Z6,CBPC9882B,30 Days,30,3.74,True,2021-01-05 00:00:00
+SUP0007,MedTech Enterprises,Kavitha Gupta,contact7@supplier7.com,+91-7734725907,"206, Main Street",Delhi,Delhi,462058,35B13445Z6,CCFB3126C,Immediate,5,3.96,True,2021-08-29 00:00:00
+SUP0008,Lifeline Medical Supply,Divya Pillai,contact8@supplier8.com,+91-8341685353,"76, Main Street",Surat,Gujarat,483106,30A68979Z8,CCFA3981A,45 Days,19,4.87,True,2022-11-06 00:00:00
+SUP0009,Apex Healthcare Pvt Ltd,Vikram Patel,contact9@supplier9.com,+91-7539531229,"331, Main Street",Mumbai,Maharashtra,490707,26B20336Z5,ACFA5961C,60 Days,5,4.25,True,2022-07-13 00:00:00
+SUP0010,Global Medical Solutions,Vikram Reddy,contact10@supplier10.com,+91-9158591851,"738, Industrial Area",Jaipur,Rajasthan,547749,11A20646Z1,CCFC4453C,45 Days,22,4.46,True,2021-08-10 00:00:00
+SUP0011,Prime Healthcare Distributors,Deepa Joshi,contact11@supplier11.com,+91-7989973300,"251, Commercial Complex",Surat,Gujarat,477970,24A17852Z3,BBFB4342B,60 Days,7,3.97,True,2022-02-09 00:00:00
+SUP0012,MediCare Supplies,Manoj Reddy,contact12@supplier12.com,+91-9492558567,"528, MG Road",Pune,Maharashtra,483654,17B26059Z5,BAPA1829B,45 Days,30,4.42,True,2022-04-22 00:00:00
+SUP0013,Wellness Medical Co,Arun Krishnan,contact13@supplier13.com,+91-8892950988,"195, Main Street",Delhi,Delhi,530617,26B75373Z5,BAPB9281B,15 Days,9,4.38,True,2022-11-13 00:00:00
+SUP0014,HealthFirst Suppliers,Deepa Rao,contact14@supplier14.com,+91-8957995755,"689, Commercial Complex",Bangalore,Karnataka,474907,27A24089Z7,ABFB6995A,45 Days,4,4.36,True,2022-06-16 00:00:00
+SUP0015,MedEquip India,Deepa Sharma,contact15@supplier15.com,+91-8265976093,"462, Industrial Area",Pune,Maharashtra,563379,31C25572Z3,ABFB6990A,15 Days,22,4.26,True,2021-08-07 00:00:00
+SUP0016,Surgical Supply House,Priya Kumar,contact16@supplier16.com,+91-7449053652,"824, Commercial Complex",Bangalore,Karnataka,536139,24A89463Z9,ABFA7438C,30 Days,21,4.0,True,2021-07-29 00:00:00
+SUP0017,Medical Mart Pvt Ltd,Meera Desai,contact17@supplier17.com,+91-8844549294,"487, MG Road",Surat,Gujarat,496562,20C24366Z7,CBPC8775B,60 Days,21,3.84,True,2022-11-10 00:00:00
+SUP0018,Unity Healthcare,Meera Reddy,contact18@supplier18.com,+91-8717892447,"739, Commercial Complex",Jaipur,Rajasthan,438738,36C41745Z1,CCPA1310B,30 Days,16,3.73,True,2021-01-24 00:00:00
+SUP0019,Advanced Medical Systems,Divya Gupta,contact19@supplier19.com,+91-9539490147,"943, Commercial Complex",Chennai,Tamil Nadu,592895,33A28098Z9,ACFC8837C,45 Days,13,4.94,True,2021-09-18 00:00:00
+SUP0020,Elite Healthcare Supplies,Arun Gupta,contact20@supplier20.com,+91-8160998587,"791, Industrial Area",Surat,Gujarat,559927,25A42311Z5,CBPB5735C,15 Days,25,4.56,True,2022-02-11 00:00:00
+SUP0021,Metro Medical Co,Kavitha Gupta,contact21@supplier21.com,+91-9606345842,"295, MG Road",Kolkata,West Bengal,550333,31C59767Z7,BAFA5712C,Immediate,14,4.89,True,2021-03-01 00:00:00
+SUP0022,Precision Instruments Ltd,Meera Iyer,contact22@supplier22.com,+91-7662180592,"278, Industrial Area",Hyderabad,Telangana,435985,13C86917Z4,AAPC4814A,Immediate,16,4.0,True,2021-09-05 00:00:00
+SUP0023,Standard Medical Supplies,Vikram Kumar,contact23@supplier23.com,+91-8803330701,"417, Commercial Complex",Mumbai,Maharashtra,525160,30A47649Z6,BCPA4804C,Immediate,8,4.13,True,2022-07-05 00:00:00
+SUP0024,Universal Healthcare,Manoj Pillai,contact24@supplier24.com,+91-8623234420,"960, Industrial Area",Bangalore,Karnataka,409821,10B84443Z2,BBFC9901C,45 Days,7,4.78,True,2021-09-09 00:00:00
+SUP0025,Quality Medical Solutions,Suresh Pillai,contact25@supplier25.com,+91-7369153343,"167, Commercial Complex",Hyderabad,Telangana,569944,18C34405Z1,CBFC4164A,60 Days,30,4.46,True,2021-11-12 00:00:00

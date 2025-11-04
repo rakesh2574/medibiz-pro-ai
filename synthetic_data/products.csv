@@ -1,0 +1,201 @@
+product_id,product_name,category,sub_category,manufacturer,hsn_code,unit_of_measurement,min_stock_level,max_stock_level,reorder_point,storage_requirements,shelf_life_days,is_active,regulatory_license_required,created_date,last_updated
+PRD00001,Needle Holder - Standard,Surgical Instruments,Needle Holder,Romsons,320445,Piece,25,150,37,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00002,Needle Holder - Standard,Surgical Instruments,Needle Holder,Poly Medicure,783764,Piece,12,60,18,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00003,Clamp - Standard,Surgical Instruments,Clamp,B. Braun,759735,Piece,44,352,66,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00004,Scalpel - Premium,Surgical Instruments,Scalpel,Kanam Latex,871964,Piece,31,217,46,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00005,Scalpel - Standard,Surgical Instruments,Scalpel,3M Healthcare,611222,Piece,32,224,48,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00006,Needle Holder - Deluxe,Surgical Instruments,Needle Holder,Kanam Latex,739225,Piece,34,170,51,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00007,Clamp - Premium,Surgical Instruments,Clamp,B. Braun,877118,Piece,12,120,18,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00008,Scalpel - Premium,Surgical Instruments,Scalpel,Philips Healthcare,382758,Piece,27,216,40,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00009,Forceps - Economy,Surgical Instruments,Forceps,Medtronic,591036,Piece,27,270,40,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00010,Clamp - Premium,Surgical Instruments,Clamp,Poly Medicure,737541,Piece,20,160,30,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00011,Needle Holder - Economy,Surgical Instruments,Needle Holder,Romsons,345839,Piece,12,84,18,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00012,Forceps - Economy,Surgical Instruments,Forceps,Abbott,474193,Piece,41,328,61,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00013,Forceps - Economy,Surgical Instruments,Forceps,HLL Lifecare,414341,Piece,45,405,67,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00014,Clamp - Deluxe,Surgical Instruments,Clamp,Hindustan Surgical,596538,Piece,18,162,27,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00015,Scalpel - Premium,Surgical Instruments,Scalpel,HLL Lifecare,814030,Piece,37,333,55,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00016,Clamp - Deluxe,Surgical Instruments,Clamp,Medtronic,733442,Piece,45,225,67,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00017,Needle Holder - Economy,Surgical Instruments,Needle Holder,Superior Medicare,825053,Piece,17,119,25,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00018,Scalpel - Economy,Surgical Instruments,Scalpel,GE Healthcare,710032,Piece,42,210,63,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00019,Needle Holder - Premium,Surgical Instruments,Needle Holder,3M Healthcare,425257,Piece,20,180,30,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00020,Clamp - Economy,Surgical Instruments,Clamp,GE Healthcare,700212,Piece,17,119,25,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00021,Forceps - Standard,Surgical Instruments,Forceps,Medtronic,497382,Piece,15,75,22,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00022,Clamp - Premium,Surgical Instruments,Clamp,HLL Lifecare,405194,Piece,40,360,60,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00023,Forceps - Premium,Surgical Instruments,Forceps,Abbott,884049,Piece,35,350,52,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00024,Clamp - Deluxe,Surgical Instruments,Clamp,Poly Medicure,399141,Piece,24,120,36,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00025,Clamp - Premium,Surgical Instruments,Clamp,Hindustan Surgical,305819,Piece,50,250,75,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00026,Scissors - Standard,Surgical Instruments,Scissors,Surgicon,721140,Piece,27,270,40,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00027,Needle Holder - Deluxe,Surgical Instruments,Needle Holder,HLL Lifecare,499070,Piece,36,216,54,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00028,Scissors - Deluxe,Surgical Instruments,Scissors,Medtronic,636769,Piece,13,130,19,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00029,Scalpel - Deluxe,Surgical Instruments,Scalpel,Superior Medicare,896553,Piece,16,96,24,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00030,Forceps - Deluxe,Surgical Instruments,Forceps,Medtronic,450345,Piece,39,234,58,"Clean, Dry Storage",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00031,Stethoscope - Standard,Diagnostic Equipment,Stethoscope,Siemens Healthineers,341493,Piece,44,220,66,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00032,Glucometer - Deluxe,Diagnostic Equipment,Glucometer,Johnson & Johnson,697871,Piece,23,184,34,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00033,Stethoscope - Standard,Diagnostic Equipment,Stethoscope,Superior Medicare,619843,Piece,39,273,58,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00034,Glucometer - Premium,Diagnostic Equipment,Glucometer,3M Healthcare,543037,Piece,13,117,19,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00035,ECG Machine - Economy,Diagnostic Equipment,ECG Machine,Surgicon,346816,Piece,47,376,70,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00036,Blood Pressure Monitor - Standard,Diagnostic Equipment,Blood Pressure Monitor,Siemens Healthineers,452218,Piece,48,240,72,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00037,Stethoscope - Standard,Diagnostic Equipment,Stethoscope,Romsons,766641,Piece,47,423,70,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00038,Stethoscope - Economy,Diagnostic Equipment,Stethoscope,Surgicon,513636,Piece,30,180,45,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00039,ECG Machine - Economy,Diagnostic Equipment,ECG Machine,Romsons,674550,Piece,14,70,21,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00040,Blood Pressure Monitor - Premium,Diagnostic Equipment,Blood Pressure Monitor,Siemens Healthineers,714443,Piece,18,126,27,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00041,Thermometer - Economy,Diagnostic Equipment,Thermometer,Hindustan Surgical,429266,Piece,44,440,66,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00042,ECG Machine - Economy,Diagnostic Equipment,ECG Machine,Romsons,843423,Piece,18,126,27,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00043,ECG Machine - Premium,Diagnostic Equipment,ECG Machine,Siemens Healthineers,523146,Piece,48,288,72,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00044,ECG Machine - Economy,Diagnostic Equipment,ECG Machine,HLL Lifecare,714072,Piece,26,130,39,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00045,Thermometer - Standard,Diagnostic Equipment,Thermometer,Johnson & Johnson,302952,Piece,18,180,27,"Dry, Cool Place",,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00046,Flask - Type 5,Laboratory Equipment,Flask,Surgicon,878064,Piece,45,225,67,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00047,Microscope - Type 3,Laboratory Equipment,Microscope,B. Braun,777180,Piece,19,152,28,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00048,Petri Dish - Type 1,Laboratory Equipment,Petri Dish,HLL Lifecare,593136,Piece,25,250,37,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00049,Incubator - Type 2,Laboratory Equipment,Incubator,Kanam Latex,433132,Piece,36,180,54,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00050,Beaker - Type 2,Laboratory Equipment,Beaker,Abbott,518530,Piece,16,128,24,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00051,Test Tube - Type 2,Laboratory Equipment,Test Tube,Poly Medicure,677054,Piece,29,174,43,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00052,Beaker - Type 3,Laboratory Equipment,Beaker,Becton Dickinson,528218,Piece,27,189,40,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00053,Petri Dish - Type 1,Laboratory Equipment,Petri Dish,GE Healthcare,394443,Piece,21,189,31,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00054,Microscope - Type 1,Laboratory Equipment,Microscope,Becton Dickinson,788765,Piece,32,320,48,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00055,Centrifuge - Type 4,Laboratory Equipment,Centrifuge,3M Healthcare,772334,Piece,26,130,39,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00056,Test Tube - Type 3,Laboratory Equipment,Test Tube,Romsons,653318,Piece,31,279,46,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00057,Pipette - Type 5,Laboratory Equipment,Pipette,B. Braun,553395,Piece,36,252,54,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00058,Incubator - Type 2,Laboratory Equipment,Incubator,Johnson & Johnson,644495,Piece,34,340,51,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00059,Pipette - Type 4,Laboratory Equipment,Pipette,Kanam Latex,748810,Piece,29,203,43,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00060,Flask - Type 4,Laboratory Equipment,Flask,Surgicon,662296,Piece,23,207,34,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00061,Centrifuge - Type 3,Laboratory Equipment,Centrifuge,Poly Medicure,722294,Piece,50,450,75,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00062,Pipette - Type 2,Laboratory Equipment,Pipette,Superior Medicare,463128,Piece,11,55,16,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00063,Centrifuge - Type 4,Laboratory Equipment,Centrifuge,Becton Dickinson,639590,Piece,46,276,69,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00064,Flask - Type 4,Laboratory Equipment,Flask,Siemens Healthineers,499828,Piece,10,50,15,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00065,Incubator - Type 5,Laboratory Equipment,Incubator,Medtronic,680516,Piece,45,270,67,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00066,Flask - Type 2,Laboratory Equipment,Flask,Superior Medicare,680695,Piece,43,387,64,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00067,Beaker - Type 5,Laboratory Equipment,Beaker,Poly Medicure,665230,Piece,40,320,60,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00068,Pipette - Type 5,Laboratory Equipment,Pipette,B. Braun,696990,Piece,25,175,37,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00069,Test Tube - Type 3,Laboratory Equipment,Test Tube,Poly Medicure,575150,Piece,44,220,66,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00070,Beaker - Type 2,Laboratory Equipment,Beaker,Superior Medicare,878637,Piece,14,112,21,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00071,Beaker - Type 1,Laboratory Equipment,Beaker,3M Healthcare,469463,Piece,34,306,51,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00072,Beaker - Type 4,Laboratory Equipment,Beaker,Becton Dickinson,304855,Piece,29,232,43,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00073,Test Tube - Type 4,Laboratory Equipment,Test Tube,Kanam Latex,479744,Piece,37,296,55,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00074,Beaker - Type 2,Laboratory Equipment,Beaker,HLL Lifecare,682826,Piece,49,441,73,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00075,Microscope - Type 1,Laboratory Equipment,Microscope,B. Braun,826564,Piece,18,144,27,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00076,Alcohol Swabs - Large,Consumables,Alcohol Swabs,Becton Dickinson,473368,Pack,31,248,46,Standard Warehouse,1299.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00077,Bandages - Small,Consumables,Bandages,3M Healthcare,685212,Piece,32,192,48,Standard Warehouse,870.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00078,Syringes - Medium,Consumables,Syringes,Siemens Healthineers,463312,Box,25,150,37,Standard Warehouse,1699.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00079,IV Sets - Large,Consumables,IV Sets,B. Braun,602131,Piece,20,140,30,Standard Warehouse,951.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00080,Alcohol Swabs - XL,Consumables,Alcohol Swabs,B. Braun,885735,Piece,47,470,70,Standard Warehouse,1227.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00081,Gloves - Small,Consumables,Gloves,3M Healthcare,584478,Strip,33,165,49,Standard Warehouse,1766.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00082,Alcohol Swabs - XL,Consumables,Alcohol Swabs,B. Braun,386465,Pack,50,400,75,Standard Warehouse,1043.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00083,IV Sets - XL,Consumables,IV Sets,Superior Medicare,656885,Pack,30,180,45,Standard Warehouse,907.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00084,Gauze - XL,Consumables,Gauze,Johnson & Johnson,766888,Strip,31,155,46,Standard Warehouse,1742.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00085,IV Sets - Medium,Consumables,IV Sets,Poly Medicure,590643,Pack,27,243,40,Standard Warehouse,1295.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00086,Gloves - Medium,Consumables,Gloves,Abbott,889862,Strip,45,270,67,Standard Warehouse,1705.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00087,IV Sets - Small,Consumables,IV Sets,Kanam Latex,376247,Box,35,350,52,Standard Warehouse,1228.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00088,IV Sets - Large,Consumables,IV Sets,B. Braun,648580,Pack,32,320,48,Standard Warehouse,1659.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00089,Gauze - Small,Consumables,Gauze,Superior Medicare,890834,Pack,17,170,25,Standard Warehouse,1109.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00090,Bandages - Large,Consumables,Bandages,Surgicon,382334,Pack,24,168,36,Standard Warehouse,1097.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00091,Bandages - Small,Consumables,Bandages,Hindustan Surgical,344680,Pack,18,180,27,Standard Warehouse,1735.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00092,Bandages - XL,Consumables,Bandages,Abbott,692166,Pack,21,105,31,Standard Warehouse,1247.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00093,Gloves - Small,Consumables,Gloves,B. Braun,628272,Piece,46,460,69,Standard Warehouse,839.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00094,Gloves - Medium,Consumables,Gloves,Becton Dickinson,397081,Strip,48,432,72,Standard Warehouse,1192.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00095,IV Sets - XL,Consumables,IV Sets,Medtronic,543585,Strip,29,261,43,Standard Warehouse,853.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00096,Gauze - Medium,Consumables,Gauze,Surgicon,516794,Piece,20,120,30,Standard Warehouse,1085.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00097,Syringes - XL,Consumables,Syringes,B. Braun,669098,Strip,28,140,42,Standard Warehouse,1204.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00098,IV Sets - Small,Consumables,IV Sets,Poly Medicure,863139,Pack,50,450,75,Standard Warehouse,1135.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00099,Masks - Large,Consumables,Masks,Superior Medicare,416519,Piece,20,140,30,Standard Warehouse,1321.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00100,Bandages - XL,Consumables,Bandages,Philips Healthcare,523074,Strip,38,190,57,Standard Warehouse,811.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00101,Bandages - Small,Consumables,Bandages,Johnson & Johnson,374839,Piece,27,243,40,Standard Warehouse,812.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00102,IV Sets - XL,Consumables,IV Sets,HLL Lifecare,527833,Strip,50,400,75,Standard Warehouse,916.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00103,Cotton - Large,Consumables,Cotton,HLL Lifecare,848923,Box,31,248,46,Standard Warehouse,1744.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00104,Syringes - XL,Consumables,Syringes,3M Healthcare,372150,Pack,30,150,45,Standard Warehouse,1557.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00105,IV Sets - XL,Consumables,IV Sets,Siemens Healthineers,344434,Pack,49,392,73,Standard Warehouse,1635.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00106,Bandages - Medium,Consumables,Bandages,GE Healthcare,535966,Strip,17,85,25,Standard Warehouse,1220.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00107,Syringes - XL,Consumables,Syringes,B. Braun,376338,Piece,39,195,58,Standard Warehouse,1045.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00108,Bandages - XL,Consumables,Bandages,Surgicon,695270,Box,39,351,58,Standard Warehouse,1026.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00109,Gloves - Large,Consumables,Gloves,Abbott,639953,Pack,10,70,15,Standard Warehouse,1341.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00110,Masks - XL,Consumables,Masks,Kanam Latex,741271,Pack,31,279,46,Standard Warehouse,1502.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00111,Gauze - Medium,Consumables,Gauze,Becton Dickinson,768459,Box,36,180,54,Standard Warehouse,1381.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00112,Alcohol Swabs - Medium,Consumables,Alcohol Swabs,Abbott,705714,Box,42,378,63,Standard Warehouse,1409.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00113,Gloves - XL,Consumables,Gloves,GE Healthcare,312528,Strip,19,95,28,Standard Warehouse,1691.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00114,Cotton - XL,Consumables,Cotton,Abbott,832320,Pack,44,352,66,Standard Warehouse,1378.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00115,Syringes - Small,Consumables,Syringes,Romsons,492390,Pack,24,240,36,Standard Warehouse,915.0,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00116,Injections - Type 1,Pharmaceuticals,Injections,GE Healthcare,663431,Pack,11,55,16,Temperature Controlled (15-25°C),697.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00117,Antiseptics - Type 3,Pharmaceuticals,Antiseptics,Johnson & Johnson,652828,Box,43,344,64,Temperature Controlled (15-25°C),944.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00118,Painkillers - Type 2,Pharmaceuticals,Painkillers,Surgicon,364688,Strip,49,490,73,Temperature Controlled (15-25°C),611.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00119,Painkillers - Type 4,Pharmaceuticals,Painkillers,Abbott,822542,Strip,26,260,39,Temperature Controlled (15-25°C),374.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00120,Antiseptics - Type 5,Pharmaceuticals,Antiseptics,Becton Dickinson,429419,Strip,32,288,48,Temperature Controlled (15-25°C),671.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00121,Injections - Type 3,Pharmaceuticals,Injections,Kanam Latex,674248,Box,34,272,51,Temperature Controlled (15-25°C),474.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00122,IV Fluids - Type 3,Pharmaceuticals,IV Fluids,Hindustan Surgical,872847,Piece,35,245,52,Temperature Controlled (15-25°C),373.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00123,IV Fluids - Type 4,Pharmaceuticals,IV Fluids,Johnson & Johnson,534439,Pack,24,240,36,Temperature Controlled (15-25°C),559.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00124,Injections - Type 1,Pharmaceuticals,Injections,Surgicon,814092,Piece,29,232,43,Temperature Controlled (15-25°C),399.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00125,Antibiotics - Type 3,Pharmaceuticals,Antibiotics,Philips Healthcare,567663,Box,22,132,33,Temperature Controlled (15-25°C),917.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00126,IV Fluids - Type 5,Pharmaceuticals,IV Fluids,Abbott,523231,Pack,40,280,60,Temperature Controlled (15-25°C),711.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00127,Antibiotics - Type 2,Pharmaceuticals,Antibiotics,3M Healthcare,484896,Strip,45,315,67,Temperature Controlled (15-25°C),457.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00128,Antiseptics - Type 5,Pharmaceuticals,Antiseptics,Philips Healthcare,401268,Pack,26,234,39,Temperature Controlled (15-25°C),755.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00129,Antibiotics - Type 2,Pharmaceuticals,Antibiotics,Superior Medicare,686213,Pack,49,294,73,Temperature Controlled (15-25°C),1028.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00130,Injections - Type 3,Pharmaceuticals,Injections,Superior Medicare,831862,Piece,18,90,27,Temperature Controlled (15-25°C),403.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00131,Antibiotics - Type 1,Pharmaceuticals,Antibiotics,Becton Dickinson,492378,Box,34,272,51,Temperature Controlled (15-25°C),744.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00132,IV Fluids - Type 2,Pharmaceuticals,IV Fluids,GE Healthcare,639893,Piece,41,369,61,Temperature Controlled (15-25°C),782.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00133,Antibiotics - Type 3,Pharmaceuticals,Antibiotics,Philips Healthcare,477966,Strip,25,175,37,Temperature Controlled (15-25°C),466.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00134,IV Fluids - Type 3,Pharmaceuticals,IV Fluids,Poly Medicure,349660,Pack,22,110,33,Temperature Controlled (15-25°C),830.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00135,Injections - Type 5,Pharmaceuticals,Injections,Poly Medicure,317416,Pack,25,150,37,Temperature Controlled (15-25°C),943.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00136,IV Fluids - Type 2,Pharmaceuticals,IV Fluids,Johnson & Johnson,490852,Box,48,240,72,Temperature Controlled (15-25°C),648.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00137,Painkillers - Type 5,Pharmaceuticals,Painkillers,Poly Medicure,505332,Piece,11,66,16,Temperature Controlled (15-25°C),380.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00138,IV Fluids - Type 3,Pharmaceuticals,IV Fluids,Romsons,312932,Pack,13,78,19,Temperature Controlled (15-25°C),796.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00139,Vitamins - Type 4,Pharmaceuticals,Vitamins,3M Healthcare,596575,Piece,38,342,57,Temperature Controlled (15-25°C),591.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00140,Injections - Type 5,Pharmaceuticals,Injections,Romsons,547068,Piece,13,104,19,Temperature Controlled (15-25°C),776.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00141,Vitamins - Type 4,Pharmaceuticals,Vitamins,Kanam Latex,360220,Pack,48,288,72,Temperature Controlled (15-25°C),432.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00142,Vitamins - Type 5,Pharmaceuticals,Vitamins,Romsons,734647,Strip,42,378,63,Temperature Controlled (15-25°C),805.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00143,Injections - Type 5,Pharmaceuticals,Injections,Superior Medicare,890537,Strip,38,228,57,Temperature Controlled (15-25°C),788.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00144,Vitamins - Type 4,Pharmaceuticals,Vitamins,Surgicon,897622,Pack,37,259,55,Temperature Controlled (15-25°C),1046.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00145,Injections - Type 4,Pharmaceuticals,Injections,Philips Healthcare,354921,Piece,15,120,22,Temperature Controlled (15-25°C),463.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00146,Painkillers - Type 5,Pharmaceuticals,Painkillers,Becton Dickinson,349185,Pack,17,136,25,Temperature Controlled (15-25°C),727.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00147,Injections - Type 1,Pharmaceuticals,Injections,Surgicon,535686,Pack,32,160,48,Temperature Controlled (15-25°C),956.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00148,Injections - Type 4,Pharmaceuticals,Injections,Siemens Healthineers,483723,Pack,45,315,67,Temperature Controlled (15-25°C),482.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00149,Vitamins - Type 5,Pharmaceuticals,Vitamins,Surgicon,809388,Piece,48,480,72,Temperature Controlled (15-25°C),1075.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00150,Antiseptics - Type 3,Pharmaceuticals,Antiseptics,Medtronic,578354,Piece,21,126,31,Temperature Controlled (15-25°C),944.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00151,Painkillers - Type 1,Pharmaceuticals,Painkillers,Kanam Latex,375177,Box,34,272,51,Temperature Controlled (15-25°C),829.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00152,Antiseptics - Type 3,Pharmaceuticals,Antiseptics,3M Healthcare,764986,Piece,13,78,19,Temperature Controlled (15-25°C),526.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00153,Injections - Type 1,Pharmaceuticals,Injections,Poly Medicure,522966,Strip,41,369,61,Temperature Controlled (15-25°C),817.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00154,IV Fluids - Type 1,Pharmaceuticals,IV Fluids,B. Braun,582765,Piece,28,280,42,Temperature Controlled (15-25°C),1059.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00155,Antibiotics - Type 2,Pharmaceuticals,Antibiotics,Johnson & Johnson,623786,Piece,10,60,15,Temperature Controlled (15-25°C),673.0,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00156,Hospital Bed - Type 3,Medical Devices,Hospital Bed,Johnson & Johnson,568725,Piece,10,80,15,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00157,Walker - Type 4,Medical Devices,Walker,Philips Healthcare,736239,Piece,42,378,63,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00158,Wheelchair - Type 4,Medical Devices,Wheelchair,Philips Healthcare,334665,Piece,11,88,16,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00159,Oxygen Concentrator - Type 4,Medical Devices,Oxygen Concentrator,HLL Lifecare,769761,Piece,50,400,75,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00160,Wheelchair - Type 3,Medical Devices,Wheelchair,Medtronic,440789,Piece,39,390,58,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00161,Nebulizer - Type 1,Medical Devices,Nebulizer,HLL Lifecare,499365,Piece,47,376,70,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00162,Hospital Bed - Type 3,Medical Devices,Hospital Bed,Romsons,481552,Piece,20,100,30,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00163,Oxygen Concentrator - Type 5,Medical Devices,Oxygen Concentrator,Johnson & Johnson,458854,Piece,32,320,48,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00164,Walker - Type 1,Medical Devices,Walker,Medtronic,419942,Piece,22,132,33,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00165,Walker - Type 4,Medical Devices,Walker,Philips Healthcare,680082,Piece,47,376,70,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00166,CPAP Machine - Type 3,Medical Devices,CPAP Machine,B. Braun,423666,Piece,14,112,21,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00167,Hospital Bed - Type 5,Medical Devices,Hospital Bed,Superior Medicare,346055,Piece,42,210,63,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00168,Wheelchair - Type 1,Medical Devices,Wheelchair,Medtronic,602046,Piece,14,140,21,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00169,Oxygen Concentrator - Type 5,Medical Devices,Oxygen Concentrator,Hindustan Surgical,715359,Piece,39,351,58,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00170,Nebulizer - Type 5,Medical Devices,Nebulizer,Surgicon,833934,Piece,30,270,45,Standard Warehouse,,True,True,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00171,Face Shield - XL,PPE,Face Shield,3M Healthcare,384753,Piece,15,135,22,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00172,Protective Gown - XL,PPE,Protective Gown,Kanam Latex,659977,Piece,43,387,64,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00173,Shoe Cover - XL,PPE,Shoe Cover,Philips Healthcare,634853,Piece,48,240,72,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00174,Face Shield - Large,PPE,Face Shield,Surgicon,377481,Piece,34,238,51,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00175,Shoe Cover - Small,PPE,Shoe Cover,HLL Lifecare,777394,Piece,19,133,28,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00176,Protective Gown - Small,PPE,Protective Gown,Johnson & Johnson,553681,Piece,34,340,51,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00177,Safety Goggles - Small,PPE,Safety Goggles,Kanam Latex,829295,Piece,37,333,55,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00178,Shoe Cover - Medium,PPE,Shoe Cover,Surgicon,475453,Piece,41,246,61,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00179,Protective Gown - Small,PPE,Protective Gown,3M Healthcare,542322,Piece,42,378,63,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00180,Safety Goggles - Large,PPE,Safety Goggles,Surgicon,806226,Piece,48,384,72,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00181,Safety Goggles - Medium,PPE,Safety Goggles,Poly Medicure,890766,Piece,12,96,18,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00182,Hair Cover - Large,PPE,Hair Cover,Superior Medicare,667739,Piece,44,264,66,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00183,Protective Gown - Large,PPE,Protective Gown,Becton Dickinson,855683,Piece,38,304,57,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00184,N95 Mask - XL,PPE,N95 Mask,3M Healthcare,432735,Piece,48,288,72,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00185,Safety Goggles - XL,PPE,Safety Goggles,Medtronic,604080,Piece,16,160,24,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00186,Bedside Table - Type 1,Hospital Furniture,Bedside Table,HLL Lifecare,431344,Piece,38,342,57,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00187,Examination Table - Type 2,Hospital Furniture,Examination Table,Kanam Latex,669554,Piece,11,88,16,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00188,IV Stand - Type 4,Hospital Furniture,IV Stand,Romsons,366857,Piece,24,120,36,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00189,Doctor Stool - Type 3,Hospital Furniture,Doctor Stool,Abbott,419627,Piece,12,84,18,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00190,Doctor Stool - Type 2,Hospital Furniture,Doctor Stool,Romsons,877970,Piece,38,342,57,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00191,Examination Table - Type 3,Hospital Furniture,Examination Table,Becton Dickinson,476629,Piece,45,450,67,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00192,Examination Table - Type 3,Hospital Furniture,Examination Table,Superior Medicare,494648,Piece,17,85,25,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00193,Examination Table - Type 1,Hospital Furniture,Examination Table,Siemens Healthineers,709486,Piece,44,220,66,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00194,Doctor Stool - Type 2,Hospital Furniture,Doctor Stool,HLL Lifecare,538664,Piece,10,90,15,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00195,IV Stand - Type 1,Hospital Furniture,IV Stand,Hindustan Surgical,728856,Piece,14,126,21,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00196,Medical Cart - Type 4,Hospital Furniture,Medical Cart,Hindustan Surgical,335691,Piece,34,238,51,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00197,Bedside Table - Type 1,Hospital Furniture,Bedside Table,Philips Healthcare,582440,Piece,50,250,75,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00198,IV Stand - Type 1,Hospital Furniture,IV Stand,Superior Medicare,588679,Piece,31,310,46,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00199,Doctor Stool - Type 4,Hospital Furniture,Doctor Stool,Abbott,817533,Piece,18,90,27,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
+PRD00200,Examination Table - Type 3,Hospital Furniture,Examination Table,B. Braun,465115,Piece,22,110,33,Standard Warehouse,,True,False,2024-01-01 00:00:00,2025-11-01 23:15:34
