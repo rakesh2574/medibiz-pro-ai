@@ -7,6 +7,7 @@ Author: AI Software Architect Team
 Version: 2.0 - With Login and Secure API Key Management
 """
 from nl_to_sql import NLToSQLConverter
+from knowledge_graph_page import show_knowledge_graph_page
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -260,6 +261,7 @@ def show_sidebar():
                 "💰 Sales Orders",
                 "📊 Inventory",
                 "📈 Analytics",
+                "🔗 Supply Chain KG",
                 "💬 AI Assistant"
             ],
             key="navigation"
@@ -1427,6 +1429,8 @@ def main():
         show_inventory_page(data)
     elif selected_page == "📈 Analytics":
         show_analytics_page(data)
+    elif selected_page == "🔗 Supply Chain KG":
+        show_knowledge_graph_page(data)
     elif selected_page == "💬 AI Assistant":
         show_ai_assistant_page(data)
 
